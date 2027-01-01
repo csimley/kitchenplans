@@ -1,0 +1,761 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Inset cabinet course</title>
+<meta name="description" content="Ten lessons for building and installing inset Shaker kitchen cabinets, with practice projects, calculators and a troubleshooting guide.">
+<meta name="robots" content="noindex,nofollow">
+<meta name="theme-color" content="#4f4d36">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='5' fill='%234f4d36'/%3E%3Cpath d='M6 5h9v22H6zM17 5h9v22h-9z' fill='%23e8e1d2'/%3E%3Ccircle cx='12.5' cy='15' r='1.6' fill='%23b88a42'/%3E%3Ccircle cx='19.5' cy='15' r='1.6' fill='%23b88a42'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Besley:wght@500;600;700&family=Figtree:wght@400;500;600;700&display=swap">
+<style>
+body{margin:0}[hidden]{display:none!important}
+:root{color-scheme:light dark;
+--bg:light-dark(#ffffff,#1a1a13);--ink:light-dark(#25241a,#efebdf);--soft:light-dark(#5e5b49,#b9b4a0);
+--panel:light-dark(#f1eee5,#26251b);--line:light-dark(#d9d4c4,#3e3c2d);
+--green:#4f4d36;--deep:#35341f;--linen:#e8e1d2;--brass:#d3a558;--accent:light-dark(#7c5a1c,#dcb26a);
+--bad:light-dark(#a8321f,#f08a74);--good:light-dark(#3f6138,#a3c795);
+--wood:light-dark(#e0cfae,#b59f78);--ply:light-dark(#c9b48c,#8d7a57);--metal:light-dark(#8b949b,#9aa4ab);--stroke:light-dark(#4b4636,#14130d);
+--disp:Besley,"Rockwell","Georgia",serif;--body:Figtree,"Segoe UI",system-ui,sans-serif}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:76px}
+body{background:var(--bg);color:var(--ink);font:16.5px/1.58 var(--body);overflow-x:clip}
+.band{padding-block:clamp(34px,4.5vw,68px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+.w{max-width:1200px;margin:0 auto}
+h1,h2,h3{font-family:var(--disp);line-height:1.1;margin:0;text-wrap:balance}
+h1{font-size:clamp(36px,5.2vw,58px);font-weight:600;letter-spacing:-.01em}
+h2{font-size:clamp(28px,3.4vw,40px);font-weight:600}
+h3{font-size:clamp(20px,2.1vw,25px);font-weight:600}
+h4{font:700 16.5px/1.3 var(--body);margin:26px 0 8px}
+p{margin:0 0 12px;max-width:68ch}
+a{color:var(--accent);text-underline-offset:3px}
+button,input,select,textarea{font:inherit;color:inherit}
+:focus-visible{outline:3px solid var(--brass);outline-offset:2px}
+.lead{color:var(--soft);font-size:18px;margin-top:12px}
+
+/* opening */
+.top{background:var(--green);color:#fffdf6;margin-top:calc(-1*env(safe-area-inset-top,0px));padding-top:calc(env(safe-area-inset-top,0px) + clamp(28px,4vw,56px))}
+.top .w{display:grid;grid-template-columns:minmax(0,.86fr) minmax(0,1.14fr);gap:clamp(24px,4vw,60px);align-items:center}
+.top p{color:#ece6d6;font-size:18px;max-width:46ch}
+.top h1{margin-bottom:18px}
+.cta{display:inline-flex;align-items:center;min-height:48px;padding:0 22px;border-radius:6px;background:var(--brass);color:#221c0c;font-weight:700;text-decoration:none}
+.prog{margin-top:26px;max-width:400px}
+.prog b{display:block;font-size:17px}
+.bar{height:10px;border-radius:5px;background:#34331f;overflow:hidden;margin:8px 0}
+.bar i{display:block;height:100%;background:var(--brass);width:0}
+.prog small{font-size:14px;color:#d8d1bc}
+.bk{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
+.bk button{min-height:44px;padding:0 14px;border-radius:6px;border:1px solid #a19d7c;background:transparent;color:#fffdf6;font-weight:600;font-size:15px;cursor:pointer}
+.tr{background:var(--deep);border-radius:10px;padding:clamp(12px,1.8vw,22px)}
+.tr svg{display:block;width:100%;height:auto;max-height:350px}
+.tr h2{font-size:22px}
+.tr .say{color:#fffdf6;font-size:16px;margin:10px 0 12px;min-height:4.7em;max-width:none}
+.pre{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
+.pre button{min-height:44px;padding:0 14px;border-radius:6px;border:1px solid #8a8665;background:transparent;color:#fffdf6;font-weight:600;font-size:15px;cursor:pointer}
+.pre button[aria-pressed=true]{background:var(--linen);color:#25241a;border-color:var(--linen)}
+.ctl{display:grid;grid-template-columns:1fr 1fr;gap:4px 22px;border-top:1px solid #5b593f;padding-top:12px}
+.ctl label{display:grid;grid-template-columns:1fr auto;column-gap:8px;font-size:14.5px;color:#ece6d6;align-items:center}
+.ctl label.all{grid-column:1/-1}
+.ctl output{font-weight:700;color:#fffdf6;font-variant-numeric:tabular-nums}
+.ctl input{grid-column:1/-1;width:100%;height:32px;accent-color:var(--brass);margin:0}
+.ctl strong{font-size:15px}
+
+/* section links */
+nav{position:sticky;top:env(safe-area-inset-top,0px);z-index:5;background:var(--bg);border-bottom:1px solid var(--line);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--bg);z-index:6}
+.scroll{overflow-x:auto}
+nav .scroll{display:flex;gap:26px;max-width:1200px;margin:0 auto;scrollbar-width:none}
+nav a{flex:none;color:var(--ink);text-decoration:none;font-weight:600;font-size:15.5px;min-height:52px;display:flex;align-items:center}
+nav a:hover{color:var(--accent)}
+
+/* lessons */
+.les{border-top:1px solid var(--line)}
+.les:last-of-type{border-bottom:1px solid var(--line)}
+.les>summary{list-style:none;cursor:pointer;display:grid;grid-template-columns:58px minmax(0,1fr) auto;gap:6px 14px;align-items:center;padding:20px 0;min-height:44px}
+summary::-webkit-details-marker{display:none}
+.les>summary>b{font:600 40px/1 var(--disp);color:var(--accent)}
+.les>summary span{color:var(--soft);display:block;font-size:16px;margin-top:5px;max-width:62ch}
+.les>summary em{font-style:normal;font-weight:700;font-size:15px;font-variant-numeric:tabular-nums;color:var(--soft);white-space:nowrap}
+.les>summary em.full{color:var(--good)}
+.les>summary:hover h3{color:var(--accent)}
+.in{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);gap:8px clamp(26px,4vw,60px);padding:4px 0 42px}
+.in>div>h4:first-child{margin-top:0}
+.in ol,.in ul,.plain{margin:0;padding-left:1.25em}
+.in li,.plain li{margin-bottom:9px;max-width:66ch}
+.in li::marker{color:var(--accent);font-weight:700}
+.side>*+*{margin-top:22px}
+fig,figure{margin:0}
+figure svg{display:block;width:100%;max-width:540px;height:auto;background:var(--panel);border-radius:8px}
+figcaption{font-size:14.5px;color:var(--soft);margin-top:8px;max-width:58ch}
+svg text{font-family:var(--body);font-size:13px;fill:var(--ink)}
+.wd{fill:var(--wood);stroke:var(--stroke)}.pl{fill:var(--ply);stroke:var(--stroke)}.mt{fill:var(--metal);stroke:var(--stroke)}
+.ld{stroke:var(--ink);fill:none;stroke-width:1}.hi{stroke:var(--bad);fill:none;stroke-width:2}
+svg .b{font-weight:700}svg .r{fill:var(--bad);font-weight:700}
+.pass{background:var(--panel);border-radius:8px;padding:18px 20px 12px}
+.pass h4{margin:0 0 6px}
+.ck{display:grid;grid-template-columns:24px 1fr;gap:12px;padding:9px 0;cursor:pointer;line-height:1.42}
+.ck input{width:22px;height:22px;margin:1px 0 0;accent-color:var(--good)}
+textarea{width:100%;min-height:84px;padding:11px 13px;border:1px solid var(--line);border-radius:7px;background:var(--bg);font-size:16px;resize:vertical}
+.nt{font-weight:700;display:block;margin-bottom:6px;font-size:16px}
+.wa{list-style:none;padding:0!important}.wa li{margin-bottom:8px}
+table{border-collapse:collapse;width:100%;font-variant-numeric:tabular-nums}
+th,td{text-align:left;padding:9px 12px 9px 0;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-size:15px;color:var(--soft);font-weight:600}
+tr.on td{font-weight:700;color:var(--accent)}
+
+/* practice */
+.pr{background:var(--linen);color:#25241a}
+:root[data-theme=dark] .pr{background:#3a3927;color:#efebdf}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]) .pr{background:#3a3927;color:#efebdf}}
+.pr .lead{color:inherit;opacity:.85}
+.pr ol{list-style:none;margin:30px 0 0;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:30px}
+.pr li{border-top:3px solid currentColor;padding-top:16px}
+.pr li h3{font-size:21px;margin-bottom:10px}
+.pr li p{font-size:16px}
+
+/* calculators */
+.calc{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px;margin-top:28px}
+.calc form{background:var(--panel);border-radius:10px;padding:clamp(18px,2.2vw,28px)}
+.calc .f{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px 16px;margin:16px 0}
+.calc label{font-size:15px;font-weight:600;display:block}
+.calc label input:not([type=checkbox]),.calc select{display:block;width:100%;min-height:46px;margin-top:5px;padding:0 12px;border:1px solid var(--line);border-radius:6px;background:var(--bg);font-size:16.5px}
+.calc label.c{display:flex;gap:10px;align-items:center;grid-column:1/-1;min-height:44px}
+.calc label.c input{width:20px;height:20px;accent-color:var(--good)}
+.calc dl{margin:0;border-top:2px solid var(--ink)}
+.calc dl div{display:flex;justify-content:space-between;gap:16px;padding:9px 0;border-bottom:1px solid var(--line)}
+.calc dd{margin:0;font-weight:700;text-align:right;font-variant-numeric:tabular-nums}
+.calc dl div:first-child dd{font:600 23px/1.2 var(--disp)}
+.calc form>p{font-size:15px;color:var(--soft);margin:12px 0 0}
+
+/* fixes */
+.find{display:grid;grid-template-columns:minmax(0,1fr);gap:14px;margin:24px 0 20px}
+.find input{width:100%;min-height:54px;border:2px solid var(--ink);border-radius:8px;padding:0 16px;font-size:18px;background:var(--bg)}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chips button{min-height:44px;padding:0 15px;border:1px solid var(--line);border-radius:6px;background:var(--bg);font-weight:600;font-size:15px;cursor:pointer}
+.chips button[aria-pressed=true]{background:var(--green);border-color:var(--green);color:#fffdf6}
+#fixes{columns:2;column-gap:46px}
+#fixes details{break-inside:avoid;border-bottom:1px solid var(--line)}
+#fixes summary{list-style:none;cursor:pointer;padding:13px 26px 13px 0;font-weight:600;position:relative;line-height:1.35}
+#fixes summary::after{content:"+";position:absolute;right:4px;top:10px;font-size:22px;line-height:1.2;color:var(--accent)}
+#fixes details[open] summary::after{content:"–"}
+#fixes summary small{display:block;font-weight:500;font-size:14px;color:var(--soft)}
+#fixes details p{font-size:16px;margin:0 0 9px}
+#fixes details p:last-child{margin-bottom:18px}
+
+/* build order */
+.bo td{padding:15px 16px 15px 0}.bo td:nth-child(n+3){width:84px;text-align:center}.bo th:nth-child(n+3){text-align:center}
+.bo td b{display:block;font-size:17.5px}.bo td input{width:24px;height:24px;accent-color:var(--good)}
+.bo td small{font-size:15px;color:var(--soft)}
+.bo td label{display:inline-flex;min-width:44px;min-height:44px;align-items:center;justify-content:center}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+.end{background:var(--green);color:#f3eee0}.end a{color:#f0cf93}.end .cols{display:grid;grid-template-columns:1fr 1fr;gap:20px 56px;margin-top:22px}.end ul{margin:0;padding-left:1.1em}.end li{margin-bottom:8px}.end h3{margin-bottom:12px}.end p{color:#ddd6c2}
+
+@media(max-width:900px){.top .w,.in,.calc,.end .cols{grid-template-columns:minmax(0,1fr)}.pr ol{grid-template-columns:1fr 1fr}#fixes{columns:1}.tr .say{min-height:0}}
+@media(max-width:600px){.pr ol{grid-template-columns:1fr}.les>summary{grid-template-columns:38px minmax(0,1fr) auto}.les>summary>b{font-size:30px}.les>summary span{font-size:15.5px}
+.bo thead{display:none}.bo tr{display:grid;grid-template-columns:repeat(4,1fr);padding:14px 0;border-bottom:1px solid var(--line)}.bo td{border:0;padding:4px 0}.bo td:nth-child(1),.bo td:nth-child(2){grid-column:1/-1}.bo td:nth-child(n+3){width:auto;text-align:left}.bo td:nth-child(n+3)::before{content:attr(data-l);display:block;font-size:13.5px;color:var(--soft)}.bo td label{justify-content:flex-start}}
+@media(prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}.bar i{transition:width .3s}}
+</style>
+</head>
+<body>
+
+<header class="band top"><div class="w">
+ <div>
+  <h1>Inset cabinet course</h1>
+  <p>Ten lessons for the 23 cabinets, 35 inset doors and 17 drawers in your kitchen plan, in the order you'll need them. Each one ends with checks to pass before you cut anything that matters.</p>
+  <a class="cta" id="go" href="#lesson-1">Start lesson 1</a>
+  <div class="prog"><b id="pn">0 checks passed</b><div class="bar"><i id="pb"></i></div><small id="ps" aria-live="polite">Progress and notes save in this browser.</small>
+  <div class="bk"><button type="button" id="bs">Save a backup</button><button type="button" id="br">Restore a backup</button><input type="file" id="bf" accept=".json,application/json" hidden aria-label="Backup file"></div></div>
+ </div>
+ <div class="tr">
+  <h2>Practice reading the gaps</h2>
+  <div class="pre" id="pre"><button type="button" data-p="rack">Racked cabinet</button><button type="button" data-p="sag">Sagging door</button><button type="button" data-p="rub">Doors rubbing</button><button type="button" data-p="even">All even</button></div>
+  <svg id="cab" viewBox="0 -14 560 430" role="img" aria-label="Inset base cabinet with two doors. The gap sizes around the doors change as you adjust it."></svg>
+  <p class="say" id="say" aria-live="polite"></p>
+  <div class="ctl" id="ctl"></div>
+ </div>
+</div></header>
+
+<nav><div class="scroll"><a href="#lessons">Lessons</a><a href="#practice">Practice projects</a><a href="#calculators">Calculators</a><a href="#problems">Fix a problem</a><a href="#order">Build order</a><a href="#sources">Sources</a></div></nav>
+
+<section class="band" id="lessons"><div class="w">
+<h2>Ten lessons, in build order</h2>
+<p class="lead">Mastery here means one habit: catch a small error at the step that made it. Everything in an inset kitchen traces back to flat, square parts.</p>
+<div style="margin-top:26px">
+
+<details class="les" id="lesson-1" open><summary><b>1</b><div><h3>Tune the shop</h3><span>Set up your machines so square parts are the default, not luck.</span></div><em></em></summary>
+<div class="in"><div>
+<p>Your plan calls for 1/8" gaps. A crosscut that's 1/32" off over the width of a panel uses up a quarter of that before you've assembled anything.</p>
+<h4>How to do it</h4>
+<ol>
+<li><strong>Blade to miter slot.</strong> Mark one tooth. Measure from the slot to that tooth at the front of the blade, then rotate it and measure at the back. Aim for a difference of 0.003" or less.</li>
+<li><strong>Fence to blade.</strong> Set it parallel, or open a few thousandths at the back. Never let it pinch in at the back, because that causes burning and kickback.</li>
+<li><strong>Crosscut sled: the five-cut test.</strong> Trim all four edges of a scrap panel in turn, then cut a 1" strip off the first edge again. Measure the strip's width at each end. The difference divided by four is your error over the strip's length.</li>
+<li><strong>Blade tilt: the flip test.</strong> Crosscut a board standing on edge, flip one half over and butt the cut ends together. Any gap shows double the real error.</li>
+<li><strong>Use the right blade.</strong> Use 24 to 40 teeth to rip maple, and 60 to 80 teeth with a zero-clearance insert for plywood crosscuts. Put a fresh splinter strip on the track saw.</li>
+</ol>
+<h4>Tricks of the trade</h4>
+<ul>
+<li><strong>Cut by setup, not by cabinet.</strong> Cut every part that shares a dimension before you move the fence, plus one or two spares. Parts that match exactly matter more than parts that match the tape.</li>
+<li><strong>Use one tape measure for the whole job.</strong> Two tapes can disagree by 1/32".</li>
+<li><strong>Undercut your stop blocks.</strong> A small chamfer at the bottom gives sawdust somewhere to go, so it can't push the part off its mark.</li>
+<li><strong>Warm the wood, not just the air.</strong> Glue turns chalky and weak when it's cold. Titebond's lower limits are 50°F for Original, 55°F for II and 45°F for III. In winter, glue up somewhere heated.</li>
+<li><strong>Catch dust at the tool.</strong> Wear a fitted respirator when you sand or cut MDF, even with a collector running.</li>
+<li><strong>If you're cutting on your SawStop,</strong> keep wet wood and metal away from the blade. Both can fire the brake.</li>
+</ul></div>
+<div class="side">
+<div class="pass"><h4>Pass these before lesson 2</h4>
+<label class="ck"><input type="checkbox" data-k="l1a"><span>The blade is within 0.003" of parallel to the miter slot</span></label>
+<label class="ck"><input type="checkbox" data-k="l1b"><span>The five-cut test shows 0.005" or less over 12"</span></label>
+<label class="ck"><input type="checkbox" data-k="l1c"><span>A 24" × 30" plywood test panel has diagonals within 1/32" of each other</span></label>
+<label class="ck"><input type="checkbox" data-k="l1d"><span>A plywood crosscut is clean on both faces</span></label></div>
+<div><h4>Watch and read</h4><ul class="wa"><li><a href="https://www.youtube.com/watch?v=jvjZKFSXkNA">How to align your table saw blade (Rockler)</a></li><li><a href="https://www.finewoodworking.com/2011/07/01/build-a-super-precise-tablesaw-crosscut-sled">Build a super-precise crosscut sled (Fine Woodworking)</a></li></ul></div>
+<div><label class="nt" for="n1">Your notes</label><textarea id="n1" data-n="l1" placeholder="Saw settings, blade numbers, what was off"></textarea></div>
+</div></div></details>
+
+<details class="les" id="lesson-2"><summary><b>2</b><div><h3>Measure the room and make story sticks</h3><span>Carry the room to the shop on a stick, so you never cut from a misread tape.</span></div><em></em></summary>
+<div class="in"><div>
+<p>Take final measurements after the beam, drywall and floor are finished. Anything measured before that is for planning only.</p>
+<h4>How to do it</h4>
+<ol>
+<li><strong>Get the hardware first.</strong> Have the hinges, slides, trash kit, farmhouse sink and appliance spec sheets in hand before you cut. They set the sizes, not the other way around.</li>
+<li><strong>Find the floor's high point.</strong> Set a laser line and measure down to the floor every 12" along each run. The shortest measurement is the high point, and every base height starts there.</li>
+<li><strong>Find the ceiling's low point</strong> the same way. Your pantry and uppers run to a 96" ceiling, so the lowest spot sets their height.</li>
+<li><strong>Check the walls.</strong> Hold a long straightedge against them for bows, check for plumb, and check corners with a 3-4-5 triangle.</li>
+<li><strong>Make a story stick for each run,</strong> one horizontal and one vertical. Mark the walls, studs, outlets, window trim, cabinet edges, frame stiles and openings at full size.</li>
+<li><strong>Draw one inset corner full size</strong> on a scrap of MDF: frame, door, hinge, blocking, slide and drawer. Most mistakes show up here, where they cost nothing.</li>
+</ol>
+<h4>Tricks of the trade</h4>
+<ul>
+<li><strong>Leave wood to scribe.</strong> Make any face frame stile that meets a wall about 1/2" too wide, then trim it to the wall at install.</li>
+<li><strong>Check that tall cabinets can stand up.</strong> A one-piece cabinet 92" tall and 24" deep needs 95 1/8" to tip upright under your 96" ceiling. Your plan's separate lower and top boxes avoid that fight.</li>
+<li><strong>Keep doors and drawers off the wall.</strong> Leave a 1 1/2" to 3" stile beside a wall so the door opens fully and the knob clears.</li>
+<li><strong>Read the dishwasher and fridge sheets twice.</strong> Face frames can narrow an opening that looked wide enough on paper.</li>
+</ul></div>
+<div class="side">
+<figure><svg viewBox="0 0 360 178" role="img" aria-label="Story stick marked with wall, stile, opening, stud and window positions"><rect class="wd" x="14" y="72" width="332" height="30"/><g class="ld"><path d="M14 72v-22M44 72v30M150 72v30M172 72v30M278 72v30M300 72v30"/></g><g class="hi"><path d="M92 102v20M238 102v20"/></g><path class="ld" d="M29 72L40 38M97 72V54M161 72L190 30M225 72V54"/><text x="14" y="44" class="b">Wall</text><text x="52" y="34">Stile</text><text x="70" y="50">Opening</text><text x="194" y="28">Shared stiles</text><text x="199" y="50">Opening</text><text x="76" y="138" class="r">Stud</text><text x="222" y="138" class="r">Stud</text><text x="14" y="164">Mark both faces: one for uppers, one for bases.</text></svg><figcaption>A horizontal story stick. Lay parts straight on it to mark them. If a part matches the stick, it fits the room.</figcaption></figure>
+<div class="pass"><h4>Pass these before lesson 3</h4>
+<label class="ck"><input type="checkbox" data-k="l2a"><span>The floor high point and ceiling low point are marked in the room</span></label>
+<label class="ck"><input type="checkbox" data-k="l2b"><span>There's a story stick for every run, and each one has been held up and checked</span></label>
+<label class="ck"><input type="checkbox" data-k="l2c"><span>The hinges, slides, sink and trash kit are in the shop</span></label>
+<label class="ck"><input type="checkbox" data-k="l2d"><span>A full-size drawing of one inset corner is done</span></label></div>
+<div><h4>Watch and read</h4><ul class="wa"><li><a href="https://www.finewoodworking.com/1994/04/01/story-poles-and-how-to-use-them">Story poles and how to use them (Fine Woodworking)</a></li><li><a href="https://www.finehomebuilding.com/2006/03/01/making-a-story-stick">Making a story stick (Fine Homebuilding)</a></li></ul></div>
+<div><label class="nt" for="n2">Your notes</label><textarea id="n2" data-n="l2" placeholder="High point, low point, wall bows, appliance sizes"></textarea></div>
+</div></div></details>
+
+<details class="les" id="lesson-3"><summary><b>3</b><div><h3>Choose and prepare the wood</h3><span>Flat doors start at the lumber rack, weeks before you build one.</span></div><em></em></summary>
+<div class="in"><div>
+<p>Most twisted doors were twisted boards first. Pick, rest and mill the door stock with more care than anything else in the kitchen.</p>
+<h4>How to do it</h4>
+<ol>
+<li><strong>Pick straight grain for the door stiles.</strong> Look for even, straight lines on the face and edge. Use the wilder boards for rails and short parts.</li>
+<li><strong>Check moisture.</strong> The USDA Wood Handbook recommends an 8% average for interior wood in most of the US, with pieces between 6% and 10%.</li>
+<li><strong>Let it settle.</strong> Stack boards on stickers in a heated space until the meter reading holds steady for a week.</li>
+<li><strong>Mill in two rounds.</strong> Joint and plane to about 1/8" over, and sticker the parts for a few days. Then take them to final size. The rest lets hidden tension show itself while you can still fix it.</li>
+<li><strong>Measure every sheet of plywood.</strong> "3/4" plywood is often closer to 23/32", and it varies by sheet. Set your dadoes to the real thickness.</li>
+</ol>
+<h4>Tricks of the trade</h4>
+<ul>
+<li><strong>Choose the pantry door stiles first.</strong> At about 66" tall they're the hardest parts in the kitchen to keep straight. Give them the best boards you have.</li>
+<li><strong>Mark a triangle across each set of parts.</strong> One triangle drawn over the assembled door tells you which part is which, and which way is up and out.</li>
+<li><strong>Make spares while the machines are set.</strong> Two extra stiles and two extra rails cost minutes now and hours later.</li>
+<li><strong>Look at boards in low side light.</strong> It shows planer marks and dents that overhead light hides.</li>
+<li><strong>Store sheet goods flat.</strong> Panels left leaning against a wall take on a bow.</li>
+</ul>
+<h4>Why 1/8" is the right gap</h4>
+<p>Your doors have a plywood panel, so only the stiles move much. Two 2 11/16" soft maple stiles going from 6% to 10% moisture grow about 1/16" together. A 1/8" gap absorbs that. A 1/16" gap may not.</p></div>
+<div class="side">
+<div class="pass"><h4>Pass these before lesson 4</h4>
+<label class="ck"><input type="checkbox" data-k="l3a"><span>Lumber reads 6% to 10% and has held steady for a week</span></label>
+<label class="ck"><input type="checkbox" data-k="l3b"><span>The pantry and tall door stiles are picked, labeled and set aside</span></label>
+<label class="ck"><input type="checkbox" data-k="l3c"><span>Milled stiles lie flat on the saw top without rocking, a few days after milling</span></label>
+<label class="ck"><input type="checkbox" data-k="l3d"><span>The real thickness is written on every plywood sheet</span></label></div>
+<div><label class="nt" for="n3">Your notes</label><textarea id="n3" data-n="l3" placeholder="Moisture readings, supplier, sheet thicknesses"></textarea></div>
+</div></div></details>
+
+<details class="les" id="lesson-4"><summary><b>4</b><div><h3>Build square boxes</h3><span>Simple joinery, done the same way 23 times.</span></div><em></em></summary>
+<div class="in"><div>
+<p>A box can be plain, but it has to be square and free of twist. The face frame copies whatever the box does, and the doors show it.</p>
+<h4>How to do it</h4>
+<ol>
+<li><strong>Break down sheets oversize</strong> with the track saw. Then cut to final size at the table saw so matching parts come off one setup.</li>
+<li><strong>Drill shelf pin holes now,</strong> while the sides lie flat. Reference every side from its bottom edge so the shelves sit level.</li>
+<li><strong>Cut shallow dadoes, 1/8" to 1/4" deep,</strong> for the bottom and fixed shelves. They keep parts from sliding while you drive screws. Dominos do the same job.</li>
+<li><strong>Cut through the finish before gluing.</strong> Wood glue won't hold to prefinished plywood. A dado exposes bare wood. Anywhere else, sand or scrape the joint bare, and add screws.</li>
+<li><strong>Assemble on a dead-flat surface.</strong> Join the sides to the bottom, then add the stretchers. Measure both diagonals before the glue grabs.</li>
+<li><strong>Square it, then attach the back.</strong> The back locks in whatever shape the box is in. Include solid 3/4" rails at the top, and at the bottom of uppers, to take the hanging screws.</li>
+<li><strong>Add blocking</strong> where slides will mount, so the mounting surface is flush with the frame opening.</li>
+</ol>
+<h4>Tricks of the trade</h4>
+<ul>
+<li><strong>Build the base separately.</strong> Set a run of boxes on one long ladder base. You level that once, instead of shimming each box. The skirting board in your plan covers it.</li>
+<li><strong>Let the frame overhang the box by 1/4"</strong> where two cabinets meet. The frames then touch before the boxes do, and the seam closes tight.</li>
+<li><strong>Set the back in about 1/2".</strong> The sides can then be scribed to a bowed wall.</li>
+<li><strong>Fix diagonals with one clamp.</strong> Put it across the longer diagonal and tighten until the two match.</li>
+<li><strong>Number each part inside a joint.</strong> Use the cabinet number and an arrow for up.</li>
+</ul></div>
+<div class="side">
+<figure><svg viewBox="0 0 360 232" role="img" aria-label="Top view of a cabinet corner showing the frame, plywood side, blocking and slide"><rect class="pl" x="57" y="20" width="48" height="128"/><rect class="wd" x="105" y="20" width="32" height="118"/><rect class="mt" x="137" y="20" width="14" height="118"/><rect class="wd" x="41" y="148" width="96" height="48"/><path class="hi" d="M137 12v196" stroke-dasharray="5 4"/><path class="ld" d="M41 126v12M41 132h16M151 70h44M121 110h74M82 44h113M137 172h58"/><text x="199" y="48">3/4" plywood side</text><text x="199" y="74">Undermount slide</text><text x="199" y="114">1/2" blocking</text><text x="199" y="176">1 1/2" frame stile</text><text x="12" y="137">1/4"</text><text x="144" y="222" class="r">Frame opening edge</text></svg><figcaption>Looking down at a front corner. With a 1 1/2" stile, a 1/4" overhang and a 3/4" side, 1/2" blocking brings the slide flush with the opening.</figcaption></figure>
+<div class="pass"><h4>Pass these before lesson 5</h4>
+<label class="ck"><input type="checkbox" data-k="l4a"><span>Both diagonals match within 1/32"</span></label>
+<label class="ck"><input type="checkbox" data-k="l4b"><span>The box sits on the saw top without rocking</span></label>
+<label class="ck"><input type="checkbox" data-k="l4c"><span>A glue joint made on a scrap of your prefinished plywood breaks in the wood, not at the finish</span></label>
+<label class="ck"><input type="checkbox" data-k="l4d"><span>Blocking sits flush with the planned frame opening, checked with a straightedge</span></label></div>
+<div><h4>Watch and read</h4><ul class="wa"><li><a href="https://www.youtube.com/watch?v=C_Ae1_26A9Y">How to build cabinets with dado joinery</a></li><li><a href="https://www.finehomebuilding.com/2025/06/03/custom-built-ins-with-job-site-tools">Basic custom built-ins like a pro (Fine Homebuilding)</a></li><li><a href="https://woodweb.com/knowledge_base/Building_Cabinets_with_Prefinished_Plywood.html">Pros on building with prefinished plywood (WoodWeb)</a></li></ul></div>
+<div><label class="nt" for="n4">Your notes</label><textarea id="n4" data-n="l4" placeholder="Dado setup, screw lengths, changes to the cut list"></textarea></div>
+</div></div></details>
+
+<details class="les" id="lesson-5"><summary><b>5</b><div><h3>Make flat, square face frames</h3><span>On an inset cabinet the frame is the door jamb, so it has to be right.</span></div><em></em></summary>
+<div class="in"><div>
+<p>With overlay doors, a frame can hide an error. With inset doors, all four sides of every opening are on display.</p>
+<h4>How to do it</h4>
+<ol>
+<li><strong>Cut all rails of one length together</strong> against a stop. Equal rails make parallel stiles.</li>
+<li><strong>Join with Dominos or pocket screws.</strong> Clamp each joint flat to the bench as you close it, because pocket screws tend to pull one part up.</li>
+<li><strong>Check each opening, not just the outside.</strong> Measure both diagonals, then the width at the top and bottom.</li>
+<li><strong>Check for twist</strong> with winding sticks before the glue sets.</li>
+<li><strong>Attach the frame to the box with glue,</strong> plus Dominos, or pocket screws where a neighboring cabinet will hide them. Line it up with the bottom shelf and the blocking first.</li>
+<li><strong>Sand the joints flush</strong> after the glue has dried fully. Sand too early and the joint sinks later.</li>
+</ol>
+<h4>Tricks of the trade</h4>
+<ul>
+<li><strong>Cut spacers to the opening width.</strong> Drop the same spacer between the stiles at the top and bottom during glue-up, and every opening comes out the same.</li>
+<li><strong>Use one long frame across several boxes</strong> where you can carry it in. You get fewer seams and stiles that line up on their own.</li>
+<li><strong>Don't force a frame onto a twisted box.</strong> Fix the box, or glue the frame on flat and shim behind it.</li>
+<li><strong>Size your doors to the real openings.</strong> Measure the finished frames and write each size inside the cabinet.</li>
+<li><strong>Put the knob screws and bumpers on the full-size drawing</strong> so nothing lands on a joint.</li>
+</ul></div>
+<div class="side">
+<figure><svg viewBox="0 0 360 190" role="img" aria-label="Winding sticks: the far stick tilts against the near stick, showing twist"><path class="pl" d="M60 52L304 36L304 54L60 70Z"/><path class="wd" d="M30 88H330V112H30Z"/><text x="76" y="34">Far stick</text><text x="36" y="132">Near stick</text><path class="ld" d="M304 54V88M60 70V88"/><text x="238" y="76" class="r">Wide gap</text><text x="66" y="84" class="r">Narrow gap</text><text x="14" y="162">Parallel edges mean flat.</text><text x="14" y="180">A wedge of light means twist.</text></svg><figcaption>Winding sticks are two straight, equal strips. Lay one across each end of the frame, crouch, and sight across the tops.</figcaption></figure>
+<div class="pass"><h4>Pass these before lesson 6</h4>
+<label class="ck"><input type="checkbox" data-k="l5a"><span>Every opening's diagonals match within 1/32"</span></label>
+<label class="ck"><input type="checkbox" data-k="l5b"><span>Each opening is the same width top and bottom, within 1/64"</span></label>
+<label class="ck"><input type="checkbox" data-k="l5c"><span>Winding sticks look parallel after the frame is on the box</span></label>
+<label class="ck"><input type="checkbox" data-k="l5d"><span>You can't feel a step at any joint with a fingernail</span></label></div>
+<div><h4>Watch and read</h4><ul class="wa"><li><a href="https://www.woodweb.com/knowledge_base/Attaching_Face_Frames_to_Cabinets.html">Attaching face frames to cabinets (WoodWeb)</a></li><li><a href="https://www.woodweb.com/knowledge_base/Inset_Door_Cabinetmaking_101.html">Inset door cabinetmaking 101 (WoodWeb)</a></li></ul></div>
+<div><label class="nt" for="n5">Your notes</label><textarea id="n5" data-n="l5" placeholder="Actual opening sizes, joint settings"></textarea></div>
+</div></div></details>
+
+<details class="les" id="lesson-6"><summary><b>6</b><div><h3>Build, hang and fit inset doors</h3><span>The hardest lesson, and the one everyone will see. Do the sample door first.</span></div><em></em></summary>
+<div class="in"><div>
+<p>This uses your own door design: soft maple frames with a 1/2" plywood panel glued into a rabbet in the back.</p>
+<h4>How to do it</h4>
+<ol>
+<li><strong>Cut stiles and rails in single setups.</strong> The <a href="#calculators">door calculator</a> gives you part sizes from the real opening.</li>
+<li><strong>Glue up on a flat surface.</strong> Use a Domino or dowels at each corner. Check diagonals and twist while you can still move the clamps.</li>
+<li><strong>Rout the rabbet, 3/8" wide and 1/2" deep,</strong> in three passes. Square the corners with a chisel, or round the panel corners to match.</li>
+<li><strong>Glue the panel in all around.</strong> Plywood barely moves, so this is safe and makes the door stiffer. Never do it with a solid wood panel, which needs room to move.</li>
+<li><strong>Trim the door to the opening</strong> with 1/8" shims. Do the bottom edge first, then the hinge side, then the top and the knob side.</li>
+<li><strong>Drill the hinge cups</strong> 35 mm wide and 13 mm (1/2") deep with a depth stop. Only 1/4" of wood is left below the cup, so test the depth on scrap.</li>
+<li><strong>Hang it bare, adjust it, label it, and take it down to paint.</strong> Fitting after paint ruins paint.</li>
+</ol>
+<h4>Your gap depends on where you drill</h4>
+<p>On Blum's inset face frame hinge, the distance from the door edge to the cup sets the gap. For your 1/8" gap, drill at 4 mm. Rockler's pack of this hinge lists 5 mm, which leaves a gap of only about 5/64".</p>
+<table><thead><tr><th>Door edge to cup</th><th>Gap you get</th><th>In inches</th></tr></thead><tbody><tr><td>6 mm</td><td>1 mm</td><td>about 3/64"</td></tr><tr><td>5 mm</td><td>2 mm</td><td>about 5/64"</td></tr><tr class="on"><td>4 mm</td><td>3 mm</td><td>about 1/8"</td></tr><tr><td>3 mm</td><td>4 mm</td><td>about 5/32"</td></tr></tbody></table>
+<p style="margin-top:10px">The sheet in your hinge box has the final word, since this changes by hinge model and door thickness.</p>
+<h4>Tricks of the trade</h4>
+<ul>
+<li><strong>Fit pairs as one door.</strong> Hang both, get the outside gaps right, then mark and trim the two center edges together.</li>
+<li><strong>Keep stiles at least 2 1/4" wide.</strong> The cup reaches about 1 9/16" in from the edge, and it has to miss the rabbet.</li>
+<li><strong>Skip the back bevel.</strong> A 3/4" door only 9" wide needs about 1/32" to swing clear, and you have 1/8".</li>
+<li><strong>Use enough hinges.</strong> Blum suggests two for doors of about 9 to 13 lb and three for 13 to 26 lb. Your plan allows five on the tall pantry doors, which also helps hold them straight.</li>
+<li><strong>Add a middle rail to the pantry doors.</strong> It stiffens them and suits the Shaker look.</li>
+<li><strong>Ease every edge slightly</strong> with sandpaper. Paint pulls away from a sharp corner.</li>
+</ul></div>
+<div class="side">
+<figure><svg viewBox="0 0 360 212" role="img" aria-label="Section through a door stile showing the hinge cup, rabbet and glued plywood panel"><text x="24" y="22" class="b">Back of door</text><path class="wd" d="M24 70H33.5V101H116.5V70H136.5V100H159V115H24Z"/><rect class="pl" x="136.5" y="70" width="206" height="30"/><path class="ld" d="M24 64V44M33.5 64V44M33.5 50H52M75 92L96 158M240 70V52M150 108L176 138M300 100V115M294 115H306"/><text x="56" y="54" class="r">4 mm</text><text x="176" y="46">1/2" plywood, glued in</text><text x="24" y="174">Cup: 35 mm wide, 1/2" deep</text><text x="206" y="142">Lip at the front</text><text x="310" y="114">1/4"</text><text x="24" y="200" class="b">Front of door</text><path class="ld" d="M176 138H200"/></svg><figcaption>Your door cut through a stile. The 1/4" left under the hinge cup is why a depth stop matters.</figcaption></figure>
+<div class="pass"><h4>Pass these on a sample door first</h4>
+<label class="ck"><input type="checkbox" data-k="l6a"><span>Every gap is 1/8", give or take 1/32"</span></label>
+<label class="ck"><input type="checkbox" data-k="l6b"><span>All four corners sit flush with the frame within 1/32"</span></label>
+<label class="ck"><input type="checkbox" data-k="l6c"><span>The door lies flat on the saw top without rocking</span></label>
+<label class="ck"><input type="checkbox" data-k="l6d"><span>The cup position gives the right gap with the hinge screws still near the middle of their range</span></label>
+<label class="ck"><input type="checkbox" data-k="l6e"><span>The fitted door is labeled with its opening and which way is up</span></label></div>
+<div><h4>Watch and read</h4><ul class="wa"><li><a href="https://www.finehomebuilding.com/project-guides/kitchens/foolproof-inset-cabinet-doors">Foolproof inset cabinet doors (Fine Homebuilding)</a></li><li><a href="https://www.youtube.com/watch?v=4SJFDEeb87c">How to make and install inset doors and drawers (WOOD magazine)</a></li><li><a href="https://youtube.com/watch?v=h_21AeR9obQ">How to fit and install inset cabinet doors</a></li></ul></div>
+<div><label class="nt" for="n6">Your notes</label><textarea id="n6" data-n="l6" placeholder="Hinge model, cup distance, router depth, sample results"></textarea></div>
+</div></div></details>
+
+<details class="les" id="lesson-7"><summary><b>7</b><div><h3>Build drawers for undermount slides</h3><span>The slides are precise, so the boxes have to be too.</span></div><em></em></summary>
+<div class="in"><div>
+<p>Undermount slides hide under the drawer and close softly. In return, they need an exact box width and a specific space under the bottom. These numbers are for Blum's Tandem 563 series. Other brands differ.</p>
+<h4>How to do it</h4>
+<ol>
+<li><strong>Size the box from the finished opening.</strong> The inside width must be the opening minus 1 21/32". Use the <a href="#calculators">drawer calculator</a>.</li>
+<li><strong>Keep sides 5/8" thick or less,</strong> and set the bottom 1/2" up from the lower edge of the sides.</li>
+<li><strong>Glue up square and flat.</strong> Check the diagonals, then set the box on the saw top and check for rocking. A twisted box never closes right.</li>
+<li><strong>Notch the back and drill the rear hook holes</strong> with Blum's template or a shop-made one.</li>
+<li><strong>Mount the slides with a spacer block</strong> cut to height. Use the same block on both sides so they match.</li>
+<li><strong>Set inset slides back from the frame.</strong> With a 1/2" box front and a 3/4" drawer front, Blum's formula puts the slide about 13/16" behind the face of the frame.</li>
+<li><strong>Attach the front last.</strong> Hold it in the opening with 1/8" shims and double-sided tape, pull the drawer open gently, and screw it on from inside.</li>
+</ol>
+<h4>Tricks of the trade</h4>
+<ul>
+<li><strong>Drill oversize holes in the box front</strong> for the front's screws, and use washer-head screws. You get a little movement for fine-tuning.</li>
+<li><strong>Know your adjustment range.</strong> You have up to 1/16" side to side, 1/8" up, and 3/16" of tilt. Use it for fine-tuning, not for rescue.</li>
+<li><strong>Block out the pantry drawers.</strong> Your oak drawers sit behind doors, so they must clear the open door and its hinges. Pad the slides inward and test with the door at 90°.</li>
+<li><strong>Cut the front and a spare</strong> from one board so the grain and paint match.</li>
+<li><strong>Load the trash pull-out before the final adjustment.</strong> A full bin sits lower than an empty one.</li>
+</ul></div>
+<div class="side">
+<figure><svg viewBox="0 0 360 226" role="img" aria-label="Front section of a drawer box on undermount slides with key clearances"><rect class="pl" x="20" y="24" width="18" height="158"/><rect class="pl" x="322" y="24" width="18" height="158"/><path class="wd" d="M52 58H68V158H52ZM292 58H308V158H292Z"/><rect class="wd" x="68" y="134" width="224" height="9"/><path class="mt" d="M38 148H50V162H66V146H86V168H38ZM322 148H310V162H294V146H274V168H322Z"/><path class="ld" d="M68 96H292M68 90v12M292 90v12M180 143V158M174 158h12"/><text x="180" y="86" text-anchor="middle" class="b">Opening minus 1 21/32"</text><text x="180" y="120" text-anchor="middle">Bottom panel</text><text x="192" y="164">1/2" recess</text><path class="hi" d="M60 24V58M54 24h12M54 58h12"/><text x="72" y="44" class="r">1/4" minimum above</text><path class="hi" d="M60 158V182M54 182h12"/><text x="72" y="190" class="r">9/16" below</text><text x="20" y="214">Not to scale</text></svg><figcaption>A drawer seen from the front, riding on two undermount slides.</figcaption></figure>
+<div class="pass"><h4>Pass these before lesson 8</h4>
+<label class="ck"><input type="checkbox" data-k="l7a"><span>The inside width is within 1/32" of the calculated size</span></label>
+<label class="ck"><input type="checkbox" data-k="l7b"><span>The box doesn't rock on a flat surface</span></label>
+<label class="ck"><input type="checkbox" data-k="l7c"><span>The drawer clicks into both locks and closes softly from 3" out</span></label>
+<label class="ck"><input type="checkbox" data-k="l7d"><span>The drawer front has even 1/8" gaps and sits flush</span></label></div>
+<div><h4>Watch and read</h4><ul class="wa"><li><a href="https://www.youtube.com/watch?v=uf7wbTD83og">Drawer box construction for Blum Tandem slides</a></li><li><a href="https://www.cabinetjoint.com/video-library/blum-tandem-drawer-glide-installation-inset/">Blum Tandem installation for inset drawers (Cabinet Joint)</a></li><li><a href="https://www.wwhardware.com/media/installation/b563h_install.pdf">Blum 563 installation sheet (PDF)</a></li></ul></div>
+<div><label class="nt" for="n7">Your notes</label><textarea id="n7" data-n="l7" placeholder="Slide model, spacer block height, setback"></textarea></div>
+</div></div></details>
+
+<details class="les" id="lesson-8"><summary><b>8</b><div><h3>Get a factory-smooth paint finish</h3><span>Prep is most of it. The paint only shows what's underneath.</span></div><em></em></summary>
+<div class="in"><div>
+<p>Write your sequence on the wall, test it on scrap, then don't change it halfway through 35 doors.</p>
+<h4>How to do it</h4>
+<ol>
+<li><strong>Finish all fitting first.</strong> Take off the hardware, fill dents, and sand to 150 or 180 grit. Vacuum, then wipe.</li>
+<li><strong>Seal plywood and MDF edges</strong> with filler or an extra coat of primer. Raw edges drink paint and stay rough.</li>
+<li><strong>Prime, then sand with 220.</strong> Use a shellac-based primer on knots and any wood that bleeds color.</li>
+<li><strong>Caulk after the first primer coat.</strong> The primer shows you every line where the panel meets the frame.</li>
+<li><strong>Apply two or three thin coats.</strong> Sand lightly between them and remove the dust.</li>
+<li><strong>Wait for the cure, not just the dry.</strong> Hang doors gently, and keep bumpers off and doors unstacked until then.</li>
+</ol>
+<h4>Two good enamels compared</h4>
+<table><thead><tr><th>At 77°F</th><th>PPG Break-Through!</th><th>BM Advance</th></tr></thead><tbody><tr><td>Recoat</td><td>2 hours</td><td>16 hours</td></tr><tr><td>Full hardness</td><td>7 days</td><td>Up to 30 days</td></tr><tr><td>Coverage per gallon</td><td>300 to 350 sq ft</td><td>400 to 500 sq ft</td></tr><tr><td>Temperature</td><td>50 to 90°F</td><td>50 to 90°F</td></tr></tbody></table>
+<p style="margin-top:10px">Break-Through! dries fast enough to coat both sides in a day, and you get your PPG discount. Advance levels better with a brush but ties up your racks much longer.</p>
+<h4>Tricks of the trade</h4>
+<ul>
+<li><strong>Estimate from your real area.</strong> Your doors come to about 108 sq ft per side. Both sides take about 2/3 gallon per coat of Break-Through!, before overspray.</li>
+<li><strong>Spray settings to start from.</strong> PPG lists a 0.009" to 0.013" airless tip at 1,500 to 2,000 psi with no thinning. For HVLP, thin 5% to 10% with water.</li>
+<li><strong>Paint the backs first.</strong> Any mark from flipping the door then lands on the back.</li>
+<li><strong>Mix all your gallons of one color together</strong> so cabinets painted weeks apart match.</li>
+<li><strong>Use low side light while you work.</strong> You'll see runs while they're still wet.</li>
+<li><strong>Match the color from a real sample.</strong> Linen and Folgate Green are deVOL colors, so have them matched and check a painted board in your kitchen's light.</li>
+<li><strong>Treat oily rags as a fire risk.</strong> Oil finishes for your white oak can make a wadded rag heat up and ignite on its own. Dry rags flat outdoors, or keep them underwater in a lidded metal can.</li>
+</ul></div>
+<div class="side">
+<div class="pass"><h4>Pass these on a sample door</h4>
+<label class="ck"><input type="checkbox" data-k="l8a"><span>The sample is smooth to the touch and free of runs in side light</span></label>
+<label class="ck"><input type="checkbox" data-k="l8b"><span>After the full cure, a fingernail doesn't mark it and tape doesn't lift it</span></label>
+<label class="ck"><input type="checkbox" data-k="l8c"><span>You approved both colors on painted boards in the kitchen, in morning and evening light</span></label>
+<label class="ck"><input type="checkbox" data-k="l8d"><span>Your full sequence and sprayer settings are written down</span></label></div>
+<div><h4>Watch and read</h4><ul class="wa"><li><a href="https://www.youtube.com/watch?v=MFxqfuRuczk">How to paint cabinet doors with an HVLP sprayer (Rogue Engineer)</a></li><li><a href="https://thewoodwhisperer.com/videos/how-to-fix-a-bad-kitchen-cabinet-paint-job/">How to fix a bad cabinet paint job (The Wood Whisperer)</a></li><li><a href="https://buyat.ppg.com/rep_pafpainttools_files/Pghpaints/TDB/V51-410.pdf">PPG Break-Through! data sheet (PDF)</a></li></ul></div>
+<div><label class="nt" for="n8">Your notes</label><textarea id="n8" data-n="l8" placeholder="Paint formula, tip size, thinning, coats, drying times"></textarea></div>
+</div></div></details>
+
+<details class="les" id="lesson-9"><summary><b>9</b><div><h3>Install level, plumb and tight to the wall</h3><span>A perfect cabinet screwed to a crooked wall becomes a crooked cabinet.</span></div><em></em></summary>
+<div class="in"><div>
+<p>Your doors already fit in the shop. Installing well means setting each box so they still do.</p>
+<h4>How to do it</h4>
+<ol>
+<li><strong>Draw a level line around the room</strong> from the floor's high point. Mark the studs above and below it. Locate wires and pipes before you drive anything.</li>
+<li><strong>Hang the uppers first,</strong> while you can stand close to the wall. Rest them on a temporary ledger screwed to the studs, and have a helper or a cabinet jack.</li>
+<li><strong>Level the ladder bases</strong> with shims, fasten them, and trim the shims. Time spent here saves it everywhere else.</li>
+<li><strong>Join neighboring frames before fastening to the wall.</strong> Clamp them flush at the top, middle and bottom, drill a pilot hole, and screw through the edge of one stile into the next.</li>
+<li><strong>Shim behind every wall screw</strong> where there's a gap. Screwing into a hollow pulls the box out of square.</li>
+<li><strong>Use real cabinet screws into studs.</strong> Number 10 washer-head or pan-head screws work well. Drywall screws are brittle and can snap under load.</li>
+<li><strong>Hang a door after each box is set.</strong> If the gaps changed, the box moved. Fix it now.</li>
+<li><strong>Scribe the last stile to the wall,</strong> and the skirting to the floor.</li>
+</ol>
+<h4>The special ones in your kitchen</h4>
+<ul>
+<li><strong>Farmhouse sink.</strong> Build the base around the actual sink, because fireclay sinks vary in size. One maker asks for a frame that holds at least 300 lb. Some fabricators also want the sink permanently set before they measure, so ask yours.</li>
+<li><strong>Island.</strong> Screw 2x blocking to the floor, set the cabinets over it, and screw through the base into the blocks. Join the two rows back to back, then add the tongue-and-groove ends last.</li>
+<li><strong>Pantry.</strong> Level the base with extra care, because an error at the floor grows over 92" of height. Screw the top boxes to the lower ones and both into studs.</li>
+<li><strong>Countertop.</strong> Cabinets should be flat and level within 1/8" over 10 feet before the quartz template. Ask your fabricator about the 8 1/2" seating overhang. One requires support past 6" for 2 cm quartz and past 10" for 3 cm.</li>
+</ul>
+<h4>Tricks of the trade</h4>
+<ul>
+<li><strong>Take off the doors, drawers and shelves before lifting,</strong> and number them.</li>
+<li><strong>Cut scribes at a slight angle</strong> so only the front edge touches the wall.</li>
+<li><strong>Put the crown or top trim on last.</strong> Keep the cabinets level and let the trim take up a wavy ceiling.</li>
+</ul></div>
+<div class="side">
+<figure><svg viewBox="0 0 360 214" role="img" aria-label="Ladder base shimmed level over an uneven floor, with the high point marked"><path d="M0 176C60 170 110 160 150 160C210 160 280 178 360 184V214H0Z" fill="var(--ply)" opacity=".55"/><rect class="wd" x="30" y="136" width="300" height="24"/><path class="pl" d="M30 54H130V136H30ZM130 54H230V136H130ZM230 54H330V136H230Z"/><path class="hi" d="M8 34H352" stroke-dasharray="6 5"/><path class="mt" d="M34 160h34l-34 12zM326 160h-38l38 19z"/><path class="ld" d="M150 160V196M300 168V196"/><text x="8" y="24" class="r">Laser line</text><text x="96" y="208" class="b">High point: start here</text><text x="276" y="208">Shims</text><text x="42" y="152" style="fill:#25241a">One long ladder base</text></svg><figcaption>Start at the high point and shim up everywhere else. You can raise a base, but you can't push it into the floor.</figcaption></figure>
+<figure><svg viewBox="0 0 360 190" role="img" aria-label="Scribing a stile to a wavy wall with a compass set to the widest gap"><path d="M0 0H62C74 30 50 62 64 96C76 130 52 160 66 190H0Z" fill="var(--ply)" opacity=".55"/><rect class="wd" x="82" y="10" width="86" height="172"/><path class="hi" d="M100 10C110 34 88 62 102 96C114 130 90 158 104 182" stroke-dasharray="6 4"/><path class="ld" d="M64 96H102M64 90v12M102 90v12M108 60L190 48M104 96H190"/><text x="10" y="30" class="b">Wall</text><text x="194" y="52">Cut on this line</text><text x="194" y="100">Compass set to</text><text x="194" y="116">the widest gap</text></svg><figcaption>Scribing: set the stile plumb, run a compass down the wall, then cut to the line.</figcaption></figure>
+<div class="pass"><h4>Pass these before the countertop visit</h4>
+<label class="ck"><input type="checkbox" data-k="l9a"><span>Base tops are within 1/8" of level and flat over 10 feet</span></label>
+<label class="ck"><input type="checkbox" data-k="l9b"><span>Every box is screwed to studs or floor blocking, with shims at each screw</span></label>
+<label class="ck"><input type="checkbox" data-k="l9c"><span>Door gaps still match what you had in the shop</span></label>
+<label class="ck"><input type="checkbox" data-k="l9d"><span>The sink is set and supported the way your fabricator asked</span></label>
+<label class="ck"><input type="checkbox" data-k="l9e"><span>Dishwasher, stove and fridge openings match their spec sheets</span></label></div>
+<div><h4>Watch and read</h4><ul class="wa"><li><a href="https://www.finehomebuilding.com/2000/07/01/installing-kitchen-cabinets">Installing kitchen cabinets (Fine Homebuilding)</a></li><li><a href="https://www.youtube.com/watch?v=b-FaEOfzqPU">Custom cabinet installation: base, alignment and fillers</a></li><li><a href="https://www.youtube.com/watch?v=65SJ9HbAQpM">How to scribe kitchen cabinets (Kerf Design)</a></li></ul></div>
+<div><label class="nt" for="n9">Your notes</label><textarea id="n9" data-n="l9" placeholder="Level line height, stud spacing, fabricator requirements"></textarea></div>
+</div></div></details>
+
+<details class="les" id="lesson-10"><summary><b>10</b><div><h3>Tune it and hand it over</h3><span>The last 2% is what people notice.</span></div><em></em></summary>
+<div class="in"><div>
+<p>Adjust in a fixed order. Each step affects the ones after it, so jumping around means chasing your tail.</p>
+<h4>How to do it</h4>
+<ol>
+<li><strong>Put on the bumpers first.</strong> They change how deep each door sits.</li>
+<li><strong>Depth.</strong> Bring each door flush with the frame. The hinge gives you about 1/8" one way and 5/64" the other.</li>
+<li><strong>Height.</strong> Even up the top and bottom gaps, and line up pairs. You have about 5/64" either way.</li>
+<li><strong>Side to side.</strong> Turn the top and bottom hinge together to shift the door. Turn them in opposite directions to straighten a tilted one.</li>
+<li><strong>Drawers.</strong> Set the height, then the side, then the tilt. Move the front on its screws if you run out.</li>
+<li><strong>Drill the knobs with a jig.</strong> Put tape on the face, clamp a backer inside, and drill from the front.</li>
+<li><strong>Touch up and write a punch list.</strong> Look at every run from across the room, then from a seated height.</li>
+</ol>
+<h4>Tricks of the trade</h4>
+<ul>
+<li><strong>If one door fights you, check the cabinet.</strong> Put a level on the frame before you touch another screw.</li>
+<li><strong>Don't plane a door in its first humid summer</strong> until you've tried the hinges. It will shrink back in winter.</li>
+<li><strong>Keep a kit:</strong> labeled touch-up paint, two spare hinges, a spare slide, extra bumpers and your jigs.</li>
+<li><strong>Recheck after a month and after a full year.</strong> Screws seat, floors settle and wood moves.</li>
+</ul></div>
+<div class="side">
+<div class="pass"><h4>Finished means</h4>
+<label class="ck"><input type="checkbox" data-k="l10a"><span>Every gap looks even from across the room and measures 1/8", give or take 1/32"</span></label>
+<label class="ck"><input type="checkbox" data-k="l10b"><span>Every door and drawer closes softly and stays shut</span></label>
+<label class="ck"><input type="checkbox" data-k="l10c"><span>Knobs line up across every run</span></label>
+<label class="ck"><input type="checkbox" data-k="l10d"><span>The touch-up kit is labeled and put away</span></label></div>
+<div><h4>Two books worth owning</h4><ul class="wa"><li><a href="https://books.google.com/books/about/Building_Traditional_Kitchen_Cabinets.html?id=5ghyEQAAQBAJ">Building Traditional Kitchen Cabinets, Jim Tolpin</a></li><li><a href="https://books.google.com/books/about/Bob_Lang_s_The_Complete_Kitchen_Cabinetm.html?id=6pc_EQAAQBAJ">The Complete Kitchen Cabinetmaker, Robert W. Lang</a></li></ul></div>
+<div><label class="nt" for="n10">Your notes</label><textarea id="n10" data-n="l10" placeholder="Punch list"></textarea></div>
+</div></div></details>
+</div></div></section>
+
+<section class="band pr" id="practice"><div class="w">
+<h2>Practice before the kitchen sees it</h2>
+<p class="lead">Each project proves the skills the next one needs. Make your expensive mistakes on the cheap ones.</p>
+<ol>
+<li><h3>One perfect corner</h3><p>Join two scraps of face frame, mill one door corner with your rabbet and panel, and drill one hinge cup.</p><p><strong>Proves:</strong> lessons 1, 3 and 5. The joint is flush and square, and the cup is the right depth.</p><label class="ck"><input type="checkbox" data-k="p1"><span>Done</span></label></li>
+<li><h3>One frame, one door</h3><p>Build a 16" × 22" frame with a single inset door. Hang it, get the gaps even, then take it off and hang it again.</p><p><strong>Proves:</strong> lesson 6. If the cup distance is wrong, you find out on one door instead of 35.</p><label class="ck"><input type="checkbox" data-k="p2"><span>Done</span></label></li>
+<li><h3>A full prototype</h3><p>Build an 18" base cabinet with a drawer over a door, painted in both of your colors. Shim it level on your worst patch of floor.</p><p><strong>Proves:</strong> lessons 4 to 10 from start to finish. It then becomes a shop cabinet.</p><label class="ck"><input type="checkbox" data-k="p3"><span>Done</span></label></li>
+<li><h3>A real room, lower stakes</h3><p>If your laundry room cabinets aren't built yet, build them before the kitchen. They have wall units, a tall cabinet and full-height doors.</p><p><strong>Proves:</strong> working in batches, hanging uppers and installing in a room that isn't square.</p><label class="ck"><input type="checkbox" data-k="p4"><span>Done</span></label></li>
+</ol></div></section>
+
+<section class="band" id="calculators"><div class="w">
+<h2>Shop calculators</h2>
+<p class="lead">Measure the finished opening, then type it in as 27 1/2 or 27.5. Results are in inches.</p>
+<div class="calc">
+<form id="cd"><h3>Inset door parts</h3><div class="f">
+<label>Opening width<input id="dw" value="27" inputmode="text" autocomplete="off"></label><label>Opening height<input id="dh" value="22 1/8" autocomplete="off"></label>
+<label>Doors in the opening<select id="dn"><option value="1">One</option><option value="2" selected>Two</option></select></label><label>Gap<input id="dg" value="1/8" autocomplete="off"></label>
+<label>Stile and rail width<input id="ds" value="2 1/2" autocomplete="off"></label><label>Rabbet width<input id="dr" value="3/8" autocomplete="off"></label>
+<label class="c"><input type="checkbox" id="dx">Add 1/16" each way to trim to fit</label></div><dl id="do" aria-live="polite"></dl><p>Rails are cut to butt between the stiles, joined with Dominos or dowels. The panel is 1/16" under the rabbet so it drops in.</p></form>
+<form id="cr"><h3>Drawer for Blum 563 slides</h3><div class="f">
+<label>Opening width<input id="rw" value="27" autocomplete="off"></label><label>Opening height<input id="rh" value="6" autocomplete="off"></label>
+<label>Box side thickness<input id="rt" value="1/2" autocomplete="off"></label><label>Drawer front thickness<input id="rf" value="3/4" autocomplete="off"></label>
+<label>Frame face to inside of back<input id="rd" value="23 1/4" autocomplete="off"></label><label>Gap<input id="rg" value="1/8" autocomplete="off"></label></div><dl id="ro" aria-live="polite"></dl><p>Slides must mount flush with the opening. Use measured thickness, since 1/2" plywood is often thinner. Confirm against the sheet packed with your slides.</p></form>
+<form id="cs"><h3>Is it square?</h3><div class="f">
+<label>Width<input id="sw" value="30" autocomplete="off"></label><label>Height<input id="sh" value="30 3/4" autocomplete="off"></label>
+<label>First diagonal<input id="s1" value="43" autocomplete="off"></label><label>Second diagonal<input id="s2" value="42 15/16" autocomplete="off"></label></div><dl id="so" aria-live="polite"></dl><p>Works for boxes, frames, openings and doors.</p></form>
+<form id="cm"><h3>How much will it move?</h3><div class="f">
+<label>Wood<select id="mw"><option value=".00289">Soft maple</option><option value=".00353">Hard maple</option><option value=".00289">Poplar</option><option value=".00365">White oak</option></select></label><label>Width across the grain<input id="mi" value="5 3/8" autocomplete="off"></label>
+<label>Dry-season moisture, %<input id="ma" value="6" inputmode="decimal" autocomplete="off"></label><label>Humid-season moisture, %<input id="mb" value="10" inputmode="decimal" autocomplete="off"></label></div><dl id="mo" aria-live="polite"></dl><p>Uses the Wood Handbook's flat-sawn figures, which are the worst case. Good between 6% and 14%. For a door with a plywood panel, enter the two stile widths added together.</p></form>
+</div></div></section>
+
+<section class="band" id="problems" style="background:var(--panel)"><div class="w">
+<h2>Fix a problem</h2>
+<p class="lead">Describe what you see, or pick the stage you're in. Each one covers the cause, the fix for now, and how to avoid it next time.</p>
+<div class="find"><label class="sr" for="q">Search problems</label><input id="q" type="search" placeholder="Try gap, twist, orange peel or stud" autocomplete="off"><div class="chips" id="chips"></div></div>
+<p id="cnt" aria-live="polite" style="color:var(--soft)"></p>
+<div id="fixes"></div>
+</div></section>
+
+<section class="band" id="order"><div class="w">
+<h2>Build your kitchen easiest first</h2>
+<p class="lead">All 23 boxes from your plan, grouped so each batch adds only one or two new skills. Sizes are width × height × depth. Confirm them against your story sticks before you cut.</p>
+<table class="bo" style="margin-top:24px"><thead><tr><th>Batch</th><th>Cabinets</th><th>Boxes built</th><th>Fronts fitted</th><th>Painted</th><th>Installed</th></tr></thead><tbody id="bo"></tbody></table>
+<h3 style="margin:38px 0 12px">Settle these before you cut</h3>
+<ul class="plain">
+<li><strong>Island seating side:</strong> your plan has six doors, each about 9" wide. Four wider doors, about 14" each, was still an open question. It changes the frames, so decide before batch 5.</li>
+<li><strong>Sink:</strong> buy it before batch 4. The base height, apron opening and support frame all come from the real one.</li>
+<li><strong>Order of the room:</strong> beam, rough electrical, drywall and flooring come before final measurements. You can build and paint the prototype while that happens.</li>
+</ul></div></section>
+
+<footer class="band end" id="sources"><div class="w"><h2>Where the numbers come from</h2>
+<p style="margin-top:14px">Hardware, glue, paint and moisture figures come from the sources below, checked January 1, 2027. Techniques and shop tolerances are standard practice. Where a product's own instructions differ, follow those.</p>
+<div class="cols"><div><h3>Hardware and wood</h3><ul>
+<li><a href="https://d2.blum.com/services/BEC003/tdm563h_ma_dok_bus_$sen-us_$aof_$v4.pdf">Blum Tandem 563 drawer specifications</a></li>
+<li><a href="https://walzcraft.com/wp-content/uploads/2014/01/I4-blum-Compact-and-CLIP-top-Hinges-blumotion-Hinges-for-Cabinet-Doors.pdf">Blum inset hinge gap table and adjustments (WalzCraft)</a></li>
+<li><a href="https://www.rockler.com/blum-soft-close-110-blumotion-inset-clip-top-hinges-for-face-frame-cabinets">Blum inset hinge cup size and default distance (Rockler)</a></li>
+<li><a href="https://ea.blum.com/en/number-of-hinges/">How many hinges per door (Blum)</a></li>
+<li><a href="https://www.woodbodger.com/wp-content/uploads/2012/02/Wood-Handbook-Chapter-13-Drying-and-Control-of-Moisture-Content.pdf">USDA Wood Handbook, chapter 13: moisture and movement</a></li>
+<li><a href="https://www.titebond.com/downloads/literature/glues/FF1040_Wood_Glues_Brochure.pdf">Titebond temperatures and assembly times</a></li>
+</ul></div><div><h3>Finish and installation</h3><ul>
+<li><a href="https://buyat.ppg.com/rep_pafpainttools_files/Pghpaints/TDB/V51-410.pdf">PPG Break-Through! data sheet</a></li>
+<li><a href="https://media.benjaminmoore.com/WebServices/prod/assets/production/datasheets/TDS_0792/20181012%20792%20TDS%20US%20OKF.pdf">Benjamin Moore Advance data sheet</a></li>
+<li><a href="https://accentcountertops.com/wp-content/uploads/2021/10/Countertop-Expectations-Checklist-Quartz-Ultra-Compact-Updated-January-2021.pdf">Quartz fabricator checklist (Accent)</a></li>
+<li><a href="https://installers.org/services/kraftmaid-cabinet-countertop-readiness">What fabricators check before templating</a></li>
+<li><a href="https://empire-industries.com/wp-content/uploads/2022/05/Fireclay-Installation-Instructions.pdf">Fireclay sink support and sizing (Empire)</a></li>
+<li><a href="https://www.osha.gov/wood-dust/solutions">Wood dust controls (OSHA)</a></li>
+</ul></div></div></div></footer>
+
+<script>
+{
+const $=i=>document.getElementById(i),E=s=>String(s).replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';');
+const fr=(v,d=32)=>{const neg=v<0;let n=Math.round(Math.abs(v)*d),w=Math.floor(n/d);n%=d;while(n&&n%2===0){n/=2;d/=2}return(neg&&(w||n)?'−':'')+(n?(w?w+' ':'')+n+'/'+d:w)+'"'};
+
+/* ---- gap trainer ---- */
+const W=27,H=20.5,G=.125,DW=(W-3*G)/2,Y1=3.1,Y2=17.4,X=5,S=14,st={r:0,lt:0,lb:0,lh:0,rt:0,rb:0,rh:0};
+const PR={rack:{r:5},sag:{lt:1.5,lb:-1.5},rub:{lt:1.25,lb:1.25,rt:1.25,rb:1.25},even:{}};
+const CT=[['r','Cabinet lean',-6,6,1,1],['lt','Left door, top hinge'],['rt','Right door, top hinge'],['lb','Left door, bottom hinge'],['rb','Right door, bottom hinge'],['lh','Left door height'],['rh','Right door height']];
+$('ctl').innerHTML=CT.map(([k,n,a=-2,b=2,s=.25,all])=>`<label${all?' class="all"':''}><span>${n}</span><output id="o-${k}"></output><input type="range" id="c-${k}" min="${a}" max="${b}" step="${s}" value="0"></label>`).join('');
+function geo(){
+ const mm=v=>v/25.4,R=st.r/32,L=y=>R*y/H;
+ const lb=L(Y1)+mm(st.lb),lt=L(Y2)+mm(st.lt),mL=(lt-lb)/(Y2-Y1),xl=y=>lb+mL*(y-Y1);
+ const rb=L(Y1)-mm(st.rb),rt=L(Y2)-mm(st.rt),mR=(rt-rb)/(Y2-Y1),xr=y=>rb+mR*(y-Y1);
+ const hL=mm(st.lh),hR=mm(st.rh);
+ return{R,L,mL,mR,xl,xr,hL,hR,g:{tlh:G-hL,tlm:G-hL+mL*DW,trm:G-hR-mR*DW,trh:G-hR,blm:G+hL-mL*DW,brm:G+hR+mR*DW,blh:G+hL,brh:G+hR,lt:G+xl(Y2)-L(Y2),lb:G+xl(Y1)-L(Y1),rt:G-xr(Y2)+L(Y2),rb:G-xr(Y1)+L(Y1),ct:G+xr(Y2)-xl(Y2),cb:G+xr(Y1)-xl(Y1)}};
+}
+function draw(){
+ const q=geo(),x0=70,yB=392,fs=Math.round(Math.min(23,Math.max(17,13.4*560/($('cab').clientWidth||560)))),P=(x,y)=>[x0+(1.5+x+X*q.R*y/H)*S,yB-y*S],pt=a=>a.map(p=>p.map(n=>n.toFixed(1)).join()).join(' ');
+ const ok=v=>Math.abs(v-G)<=.0325,top=H+1.5+4;
+ const quad=(a,b,c,d)=>pt([P(a,c),P(b,c),P(b,d),P(a,d)]);
+ const g=X*G,w=(W-3*g)/2,h=H-2*g;
+ const lx=y=>g+X*q.xl(y),rx=y=>W-g+X*q.xr(y),raw=(x,y)=>[x0+(1.5+x)*S,yB-y*S];
+ const door=(hx,m,hh,sg)=>{const y0=g+X*hh,c=(u,v)=>raw(hx(v)+sg*u,y0+v-sg*X*m*u);
+  const o=[c(0,0),c(w,0),c(w,h),c(0,h)],i=2.3,n=[c(i,i),c(w-i,i),c(w-i,h-i),c(i,h-i)],k=c(w-1.15,h-4.2);
+  return`<polygon points="${pt(o)}" fill="#ece5d6" stroke="#b9af97"/><polygon points="${pt(n)}" fill="#dfd7c5"/><polyline points="${pt([n[0],n[3],n[2]])}" fill="none" stroke="#a89e86" stroke-width="2.5"/><polyline points="${pt([n[0],n[1],n[2]])}" fill="none" stroke="#f8f4ea" stroke-width="2"/><ellipse cx="${k[0]+3}" cy="${k[1]+5}" rx="7.5" ry="6" fill="#8d836c" opacity=".55"/><circle cx="${k[0]}" cy="${k[1]}" r="7" fill="#b88a42"/><circle cx="${k[0]-2}" cy="${k[1]-2}" r="2.6" fill="#f3d797"/>`};
+ const tag=(x,y,v,a='middle')=>`<text x="${x}" y="${y}" text-anchor="${a}" style="font-size:${fs}px;font-weight:700;fill:${ok(v)?'#35341f':'#a8321f'}">${v<.004?'Rubs':fr(v)}</text>`;
+ const side=(x,y,v,a)=>`<text x="${x}" y="${y}" text-anchor="${a}" style="font-size:${fs}px;font-weight:700;fill:${ok(v)?'#e8e1d2':'#ffab96'}">${v<.004?'Rubs':fr(v)}</text>`;
+ const lean=y=>X*q.R*y/H*S,d0=H+1.5,ry=yB-(H+.48)*S,cx=raw(13.5,0)[0];
+ $('cab').innerHTML=`<defs><linearGradient id="qz" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#fff"/><stop offset="1" stop-color="#dcd9cf"/></linearGradient><clipPath id="cp"><rect width="560" height="430"/></clipPath></defs><g clip-path="url(#cp)">
+<polygon points="${quad(-1.5,W+1.5,-1.5,top+.4)}" fill="#e3dccb"/>
+<polygon points="${quad(W+1.5,W+2.1,-1.5,top+.4)}" fill="#a79f88"/>
+<polygon points="${quad(0,W,0,H)}" fill="#262517"/><polygon points="${quad(0,W,d0,d0+3.9)}" fill="#262517"/>
+${door(lx,q.mL,q.hL,1)}${door(rx,q.mR,q.hR,-1)}
+<g transform="translate(${lean(d0+2)} 0)"><rect x="${raw(g,0)[0]}" y="${yB-(d0+3.9-g)*S}" width="${(W-2*g)*S}" height="${(3.9-2*g)*S}" fill="#ece5d6" stroke="#b9af97"/><circle cx="${cx}" cy="${yB-(d0+1.9)*S}" r="7" fill="#b88a42"/><circle cx="${cx-2}" cy="${yB-(d0+2.1)*S-1}" r="2.6" fill="#f3d797"/></g>
+<rect x="${x0-14+lean(top)}" y="${yB-(top+1.9)*S}" width="${30*S+28}" height="${1.6*S}" rx="2" fill="url(#qz)"/>
+<rect x="${x0-8}" y="${yB+1.5*S-2}" width="${30*S+16}" height="20" fill="#cfc6b1"/></g>
+${tag(raw(1.6,0)[0]+lean(H),ry,q.g.tlh)}${tag(raw(10.9,0)[0]+lean(H),ry,q.g.tlm)}${tag(raw(16.1,0)[0]+lean(H),ry,q.g.trm)}${tag(raw(25.4,0)[0]+lean(H),ry,q.g.trh)}
+${side(x0-10+Math.min(0,lean(Y2)),yB-Y2*S+6,q.g.lt,'end')}${side(x0-10,yB-Y1*S+6,q.g.lb,'end')}${side(x0+30*S+14+Math.max(0,lean(Y2)),yB-Y2*S+6,q.g.rt,'start')}${side(x0+30*S+14,yB-Y1*S+6,q.g.rb,'start')}
+<path d="M${cx+lean(13)} ${yB-13.15*S}h44M${cx+lean(3)} ${yB-2.55*S}h44" stroke="#35341f" stroke-width="2"/>${tag(cx+lean(13)+49,yB-13.15*S+6,q.g.ct,'start')}${tag(cx+lean(3)+49,yB-2.55*S+6,q.g.cb,'start')}`;
+ for(const[k]of CT)$('o-'+k).textContent=k==='r'?(st.r?fr(Math.abs(st.r)/32)+(st.r>0?' right':' left'):'Plumb'):st[k]?(st[k]>0?'+':'−')+Math.abs(st[k])+' mm':'0';
+ const v=Object.values(q.g),worst=Math.max(...v.map(x=>Math.abs(x-G))),sd=(m,n)=>`The ${n} door is tilted, so its top gap tapers. Turn its top and bottom hinge screws in opposite directions until the gap is even.`;
+ let t;
+ if(st.r)t=`Fix the cabinet first. It leans ${fr(Math.abs(st.r)/32)} over the height of the doors, so the two doors no longer line up where they meet. Shim under the ${st.r>0?'right':'left'} side until it's plumb. Hinge screws would only hide it.`;
+ else if(worst<=.0325)t='Every gap is within 1/32" of 1/8". That\'s the standard to hold on your real doors.';
+ else if(Math.abs(q.mL)*DW>.032)t=sd(q.mL,'left');
+ else if(Math.abs(q.mR)*DW>.032)t=sd(q.mR,'right');
+ else if(Math.min(q.g.ct,q.g.cb)<G-.032)t='The doors are too close together in the middle. Turn both hinge screws on each door the same way to bring the doors back toward their stiles.';
+ else if(Math.max(q.g.ct,q.g.cb)>G+.032)t='The middle gap is too wide. Turn both hinge screws on each door the same way to bring the doors toward each other.';
+ else t='A door sits too high or too low. Use the height screw and match the top gap to the bottom gap.';
+ $('say').textContent=t+' Gaps are drawn five times wider than real ones.';
+}
+const press=p=>{for(const b of $('pre').children)b.setAttribute('aria-pressed',b.dataset.p===p)};
+$('pre').onclick=e=>{const p=e.target.dataset?.p;if(!p)return;for(const k in st){st[k]=PR[p][k]||0;$('c-'+k).value=st[k]}press(p);draw()};
+$('ctl').oninput=e=>{st[e.target.id.slice(2)]=+e.target.value;press('');draw()};
+st.r=5;$('c-r').value=5;press('rack');draw();
+
+/* ---- calculators ---- */
+const num=s=>{s=String(s).replace(/["″]/g,'').replace(/-/g,' ').trim();const m=s.match(/^(\d*\.?\d+)?\s*(?:(\d+)\s*\/\s*(\d+))?$/);
+ if(!m||!s)return NaN;let a=m[1],b=m[2],c=m[3];const f=s.match(/^(\d+)\s*\/\s*(\d+)$/);if(f)return f[1]/f[2];return(+a||0)+(b?b/c:0)};
+const val=i=>num($(i).value),rows=a=>a.map(([k,v])=>`<div><dt>${k}</dt><dd>${v}</dd></div>`).join(''),bad=a=>a.some(x=>!isFinite(x)||x<0),ask=rows([['Check your numbers','Use 27 1/2 or 27.5']]);
+const calc={
+cd(){const n=+$('dn').value,[w,h,g,s,r]=['dw','dh','dg','ds','dr'].map(val);if(bad([w,h,g,s,r]))return $('do').innerHTML=ask;
+ const x=$('dx').checked?1/16:0,a=(w-g*(n+1))/n+x,b=h-2*g+x,rl=a-2*s,pw=rl+2*r-1/16,ph=b-2*s+2*r-1/16;
+ if(rl<=0||ph<=0)return $('do').innerHTML=rows([['Too small','The stiles and rails fill the whole door']]);
+ $('do').innerHTML=rows([[n>1?'Each door':'Door',fr(a)+' × '+fr(b)],['Stiles, '+2*n,fr(b)+' long'],['Rails, '+2*n,fr(rl)+' long'],['Plywood panel'+(n>1?'s, 2':''),fr(pw)+' × '+fr(ph)]])},
+cr(){const[w,h,t,f,d,g]=['rw','rh','rt','rf','rd','rg'].map(val);if(bad([w,h,t,f,d,g]))return $('ro').innerHTML=ask;
+ if(t>.631)return $('ro').innerHTML=rows([['Sides too thick','5/8" is the maximum']]);
+ const M=25.4,sb=(t+f)*M-11.5,R=[[21,548],[18,471],[15,395],[12,319],[9,259]].find(r=>r[1]+sb+6<=d*M),iw=w-42/M,mh=h-20/M;
+ $('ro').innerHTML=rows([['Box outside width',fr(iw+2*t)],['Box inside width',fr(iw)],['Tallest box',mh>0?fr(Math.floor(mh*32)/32):'Opening is too short'],['Slide and box length',R?R[0]+'"':'Too shallow for 9" slides'],['Slide set back from frame face',fr(sb/M)],['Drawer front',fr(w-2*g)+' × '+fr(h-2*g)]])},
+cs(){const[w,h,a,b]=['sw','sh','s1','s2'].map(val);if(bad([w,h,a,b])||!w||!h)return $('so').innerHTML=ask;
+ const x=Math.abs(a*a-b*b)/(4*w),d=Math.abs(a-b),exp=Math.hypot(w,h),far=Math.abs((a+b)/2-exp)>.25;
+ $('so').innerHTML=rows([['Verdict',d<=1/32+1e-6?'Square enough':d<=1/16+1e-6?'Pull it in before the glue sets':'Stop and fix it'],['Diagonals differ by',d<1/128?'0"':fr(d,64)],['Top leans sideways by',x<1/128?'0"':fr(x,64)],['Perfect diagonal',fr(exp)]])+(far?rows([['Check your tape','These diagonals don\'t fit that size']]):'')},
+cm(){const c=+$('mw').value,w=val('mi'),a=+$('ma').value,b=+$('mb').value;if(bad([w,a,b]))return $('mo').innerHTML=ask;
+ const x=w*c*Math.abs(b-a);$('mo').innerHTML=rows([['Total movement','about '+(x<1/128?'0"':fr(x,64))],['In decimals',x.toFixed(3)+'"'],['Share of a 1/8" gap on one side',Math.round(x/.125*100)+'%']])}};
+for(const k in calc){$(k).oninput=calc[k];$(k).onsubmit=e=>e.preventDefault();calc[k]()}
+
+/* ---- problems ---- */
+const F=[
+['Cutting','Plywood splinters along the cut','A dull or coarse blade, or nothing supporting the veneer where the teeth leave it.','Fill and sand it if it will be painted. On prefinished plywood, turn that edge to a hidden side.','Use a 60 to 80 tooth blade and a zero-clearance insert, or make a 1/16" scoring cut first.'],
+['Cutting','Panels aren\'t square even though the edges are straight','The sled or miter gauge is off, or you measured from a factory edge that wasn\'t square.','Pick one long edge as the master. Recut both ends from it, then recut the other long edge.','Rerun the five-cut test from lesson 1, and mark the master edge on every panel.'],
+['Cutting','Burn marks when ripping maple','The fence pinches in at the back, the blade is dull or dirty, or the feed is too slow.','Scrape or sand the burn off. Paint and glue both hold poorly to burnt wood.','Recheck the fence, clean the blade, and keep the board moving.'],
+['Cutting','A board bends or closes on the blade as you rip it','Tension in the board is being released.','Switch the saw off and let the blade stop before you move the board. Use it for short parts once it\'s straightened.','Keep the riving knife on. Rip 1/4" wide, let it move, joint it, then rip to final width.'],
+['Cutting','The planer leaves a dip at the ends of boards','The board tips as it enters or leaves one roller. This is called snipe.','Cut the ends off. Sanding a dip flat just makes a longer dip.','Leave parts 4" long, lift the ends slightly in and out, or feed boards end to end.'],
+['Cutting','Tear-out while planing maple','The grain runs against the knives, or the cut is too deep.','Turn the board around and take very light passes. Finish with a scraper or sander.','Read the grain on the board\'s edge first, and keep the knives sharp.'],
+['Boxes','The diagonals don\'t match','Clamps were pulling at an angle, or matching parts aren\'t the same length.','If the glue is wet, clamp across the longer diagonal until they match. If it\'s dry and off by 1/16" or less, a square face frame can usually pull it in. If it\'s worse, cut the back loose and start again.','Cut matching parts in one setup, and measure diagonals before the glue grabs.'],
+['Boxes','The box rocks on a flat surface','It was clamped or screwed together on an uneven surface.','Loosen the back, weigh the box down flat and refasten. Plane the base only if the front edges are in one plane.','Assemble on the saw top or a flat torsion box.'],
+['Boxes','A glue joint on prefinished plywood lets go','The glue bonded to the finish, not the wood.','Scrape both surfaces to bare wood, reglue and add screws.','Cut a dado through the finish, or sand the joint bare first.'],
+['Boxes','A shelf is loose or too tight in its dado','Plywood thickness changed between sheets.','Loose: glue a strip of veneer into the dado. Tight: sand the hidden face of the shelf.','Measure every sheet and test the dado on an offcut of that same sheet.'],
+['Boxes','A screw split the edge of the plywood','No pilot hole, or the screw was too close to the edge.','Back it out, work glue into the split, clamp it, and move the screw over.','Drill a pilot hole and stay centered on the edge.'],
+['Frames','One part sits higher at a frame joint','The parts weren\'t clamped flat when the screw pulled tight, or they differ in thickness.','Plane or sand it flush after the glue has dried fully.','Clamp the joint to the bench with a flat block before driving the screw. Plane all frame stock in one session.'],
+['Frames','The frame twisted when it went on the box','The box is twisted and the frame followed it.','Release the clamps, flatten the box, or leave a thin shim behind the low corner.','Check the box with winding sticks before you glue on the frame.'],
+['Frames','The opening is wider at one end','The rails aren\'t the same length, or a joint slipped.','For 1/32" or less, trim the door to match. For more, cut the joint apart and redo it.','Cut rails together and clamp with identical spacers in the opening.'],
+['Frames','Pocket screws split the stile','The screws were too close to the end, too coarse for hard maple, or the drill was set too strong.','Inject glue, clamp, and replace the screw with a Domino or dowel.','Use fine-thread screws in maple and turn the clutch down.'],
+['Doors','One corner of the door sticks out past the frame','Usually the door is twisted. Sometimes the cabinet is.','Put winding sticks on both to find out which. For 1/16" or less, split the error between the top and bottom hinge depth screws. For a little more, sand the high corner flat. Remake anything worse.','Use straight-grained stiles, rest them after milling, and glue up on a flat surface.'],
+['Doors','The gap gets wider along the top of the door','The cabinet is racked, or the hinges are set unevenly.','Check the cabinet for plumb first and shim it. Then turn the top and bottom side screws in opposite directions.','Hang a door after setting each cabinet, before you move on.'],
+['Doors','A pair of doors rubs in the middle','The doors are set too far from their stiles, or they\'re slightly wide.','Turn the side screws on both doors evenly. If you run out of range, trim the two center edges equally.','Fit pairs together, and leave a full 1/8" in the center.'],
+['Doors','The hinge side gap is too tight and the screw has run out','The cup was drilled too far from the door\'s edge.','Glue a hardwood plug into the cup, let it dry, and drill again at the right distance.','Drill 4 mm from the edge for a 1/8" gap, and prove it on scrap first.'],
+['Doors','The drill came through the face of the door','The cup was drilled too deep.','Back the hole with epoxy filler, sand it flush and prime it. Once painted, it disappears.','Use a depth stop. A 3/4" door leaves only 1/4" under a 1/2" cup.'],
+['Doors','Hinge screws spin or pull out','The pilot holes were too big, or the screws were overdriven.','Glue a hardwood plug or dowel into the hole and redrill.','Use the right pilot bit and finish the last turn by hand.'],
+['Doors','The whole door sits proud of the frame, or too deep','The hinge depth is off, or the bumpers are too thick or thin.','Set the bumpers first, then use the depth screw on every hinge.','Use the same bumpers on the sample door and the real ones.'],
+['Doors','The door won\'t stay closed','It touches the frame, the bumper is too thick, or a hinge is binding.','Find the contact point with a slip of paper, then adjust. Check that every hinge is clipped on fully.','Keep hinges on one door in a straight line.'],
+['Doors','A tall pantry door bows','The stile stock moved, or only one side was sealed.','Use the middle hinges to pull it toward flat. If it\'s off by more than 1/8", remake the door.','Use the straightest stock, add a middle rail, and paint both sides the same day.'],
+['Drawers','The drawer won\'t click into its front locks','The box is too long, the bottom recess isn\'t 1/2", or the rear notch is too small.','Measure all three against the slide sheet. Deepen the notch or trim the bottom edge.','Build one test box and make it work before you cut the rest.'],
+['Drawers','The drawer rubs or feels tight','The box is too wide, or the blocking sticks out past the opening.','Plane the box sides or the blocking. If the box is too narrow, shim behind the slide instead.','Keep the inside width at the opening minus 1 21/32".'],
+['Drawers','It stops short, or the soft close doesn\'t catch','The slides aren\'t parallel, one is further forward, or a rear hook missed its hole.','Measure the slides at the front and back and even them up. Check that both hooks are in.','Mount both slides from the same spacer block and setback jig.'],
+['Drawers','The drawer front isn\'t flush or even','The front was attached before the box was adjusted.','Use the height, side and tilt adjusters first. Then loosen the front\'s screws and shift it.','Drill oversize holes in the box front so it can move.'],
+['Drawers','The box rocks or one corner closes first','The box was glued up twisted.','If it\'s slight, plane the bottom edges flat. Otherwise, rebuild it.','Glue up on a flat surface and check for rocking before the glue sets.'],
+['Drawers','A pantry drawer hits the open door','It wasn\'t blocked out past the hinge and door.','Add thicker blocking on the hinge side and build a narrower box.','Tape the drawer\'s path on the full-size drawing with the door open at 90°.'],
+['Finish','The paint is bumpy, like orange peel','The paint is too thick, the gun is too far away, or the pressure is too low.','Let it harden, sand it flat with 320, and recoat. Don\'t spray more over it.','Test on cardboard, and change one setting at a time.'],
+['Finish','Runs or sags','Too much paint in one pass, often on edges and corners.','Leave it alone until it\'s fully dry. Shave it with a razor blade, sand and recoat.','Use thin coats and spray edges first with a light pass.'],
+['Finish','Edges feel fuzzy after primer','Water-based primer raised the wood fibers.','Sand with 220 and prime again. Seal MDF edges with filler or shellac primer.','Treat it as a normal step, and plan to sand after the first coat.'],
+['Finish','Yellow or brown stains come through','Knots, sap or tannin are bleeding through water-based paint.','Spot prime with shellac-based primer, then recoat.','Seal knots and oak with shellac-based primer before any color.'],
+['Finish','Small round craters in the wet paint','Silicone, wax or oil on the surface.','Wipe the wet paint off, clean with a degreaser, sand, and seal with shellac-based primer.','Keep spray lubricants and silicone out of the paint area.'],
+['Finish','Paint stays soft or sticks to the bumpers','It hasn\'t cured. Cold, damp air and thick coats all slow it down.','Take off the bumpers, warm the room, move some air, and wait. Full hardness takes 7 to 30 days, depending on the paint.','Paint at 50°F or warmer and hold that temperature overnight.'],
+['Finish','Paint scratches off with a fingernail','Poor grip: a slick surface, dust, or no primer.','Sand back to a firm layer, prime and recoat.','Dull every glossy surface with 220, and test a taped scrap first.'],
+['Finish','A hairline crack where the stile meets the rail','The joint moved, often because of weak glue or damp wood.','Once it stops moving, open it with a knife, fill, sand and touch up.','Use dry wood and a strong joint. A few fine lines are normal on painted wood.'],
+['Install','There\'s a gap between the cabinet and the wall','The wall is bowed or out of plumb.','Scribe the stile or end panel to it. Never pull the cabinet over with screws.','Leave about 1/2" of extra width on every stile that meets a wall.'],
+['Install','The doors were perfect in the shop and now they\'re off','The box racked or twisted when you screwed it to the wall.','Back out the wall screws one at a time and watch the gap. Shim behind the one that changes it, then retighten.','Shim behind every screw, and hang a door after each box.'],
+['Install','Screws don\'t hit a stud','The stud isn\'t where you marked it, or there\'s none behind that cabinet.','Find it with a small nail hole that the cabinet will hide. Add blocking, or a rail fastened to two studs. Don\'t hang uppers on drywall anchors.','Put blocking in the walls while the drywall is open.'],
+['Install','The bases aren\'t level enough for the countertop','The floor slopes, or a base shifted after shimming.','Shim up the low sections. Plane a high box only as a last resort. Aim for 1/8" over 10 feet.','Level one long ladder base and check it again before you set the boxes.'],
+['Install','Two face frames don\'t line up','The boxes aren\'t in the same plane, or the clamp slipped.','Loosen the wall screws, clamp the frames flush with pads, then drill and screw them together.','Join the frames before fastening to the wall.'],
+['Install','A tapered gap shows at the ceiling','The ceiling isn\'t level.','Keep the cabinet level. Scribe the top trim to the ceiling to hide it.','Size the trim wide enough for the lowest and highest spots.'],
+['Install','The sink doesn\'t fit its opening','The cabinet was built from the spec sheet instead of the real sink.','Too tight: trim the opening. Too loose: glue in a scribed strip and repaint.','Have the sink in the shop before building that base.'],
+['Install','The dishwasher won\'t slide in','The opening is too narrow or low, or new flooring raised the floor.','Trim the adjacent stile or blocking. Check the unit\'s minimum height with its legs fully down.','Measure from the finished floor and follow the spec sheet.'],
+['Install','You hit a wire or pipe','It ran through the stud, or wasn\'t located first.','Stop. Turn off the circuit or the water before you touch the screw, then open the wall and repair it properly.','Map wires and pipes with photos while the walls are open.'],
+['After','Doors start to rub in summer','The wood took on moisture and grew.','Adjust the hinges first. Plane only if it still rubs at the peak of the humid season.','Keep the full 1/8" gap, and seal all six sides of every door.'],
+['After','Gaps drift after a few months','Hinge screws seated, or the floor settled under the base.','Tighten the screws, check the cabinet for plumb, and run through the order in lesson 10.','Plan to recheck after a month and after a year.'],
+['After','A crack opens beside trim or between frames in winter','Dry winter air shrank the wood.','Run a thin bead of flexible paintable caulk, then touch up.','Glue and screw frames together, and caulk in the dry season when gaps are widest.']];
+const ST=['All',...new Set(F.map(f=>f[0]))];let cur='All';
+$('chips').innerHTML=ST.map(s=>`<button type="button" aria-pressed="${s==='All'}" data-s="${s}">${s==='After'?'After install':s}</button>`).join('');
+$('fixes').innerHTML=F.map(f=>`<details><summary>${E(f[1])}<small>${f[0]==='After'?'After install':f[0]}</small></summary><p><strong>Why:</strong> ${E(f[2])}</p><p><strong>Fix it now:</strong> ${E(f[3])}</p><p><strong>Next time:</strong> ${E(f[4])}</p></details>`).join('');
+const fx=[...$('fixes').children];
+function filt(){const t=$('q').value.toLowerCase().split(/\s+/).filter(Boolean);let n=0;
+ fx.forEach((d,i)=>{const s=F[i].join(' ').toLowerCase(),on=(cur==='All'||F[i][0]===cur)&&t.every(w=>s.includes(w));d.hidden=!on;n+=on});
+ $('cnt').textContent=n?n+(n===1?' problem':' problems'):'Nothing matches. Try one word, such as gap or paint.'}
+$('q').oninput=filt;$('chips').onclick=e=>{const s=e.target.dataset?.s;if(!s)return;cur=s;for(const b of $('chips').children)b.setAttribute('aria-pressed',b.dataset.s===s);filt()};filt();
+
+/* ---- build order ---- */
+const B=[['Coffee bar','One base, 36 × 30 3/4 × 24, with two drawers over two doors. It stands alone and uses every standard skill.'],
+['Stove wall and left of sink','Four bases: the corner at 37 wide, two at 30, and one at 19 5/8. All 30 3/4 tall and 24 deep. New: working in batches and joining frames in a run.'],
+['Uppers','Six boxes, 12 1/2 deep and 40 tall at 24 1/2, 30, 30 and 23 wide, plus 30 × 21 over the microwave and 34 3/4 × 23 1/2 × 24 over the fridge. Also two fridge side panels. New: hanging weight and meeting the ceiling.'],
+['Sink base and window end','A 36 wide base with a low 22 opening under the apron, and a 9 3/8 wide end cabinet. New: building around the real sink.'],
+['Island','Stove side: a 21 wide trash pull-out and two 20 7/8 drawer stacks, 24 deep. Seating side: three door cabinets, 22 deep. New: finished on all sides and fastened to the floor.'],
+['Pantry','Two 30 × 67 1/2 × 24 lowers and two 30 × 24 × 24 top boxes, with four oak drawers inside. New: the tallest doors, and drawers behind doors. Save it for last.']];
+const SG=['Boxes built','Fronts fitted','Painted','Installed'];
+$('bo').innerHTML=B.map((b,i)=>`<tr><td><b>${i+1}. ${b[0]}</b></td><td><small>${E(b[1])}</small></td>${SG.map((s,j)=>`<td data-l="${s}"><label><span class="sr">${b[0]}: ${s}</span><input type="checkbox" data-k="b${i+1}${'abcd'[j]}"></label></td>`).join('')}</tr>`).join('');
+
+/* ---- progress ---- */
+const ck=[...document.querySelectorAll('[data-k]')],nt=[...document.querySelectorAll('[data-n]')],les=[...document.querySelectorAll('.les')];
+const KEY='inset-course';let loc={};
+try{loc=JSON.parse(localStorage.getItem(KEY)||'{}')}catch{}
+function tally(){let a=0,b=0,next=null;
+ for(const d of les){const c=[...d.querySelectorAll('[data-k]')],n=c.filter(x=>x.checked).length,e=d.querySelector('summary em');a+=n;b+=c.length;e.textContent=n+' of '+c.length;e.className=n===c.length?'full':'';if(n<c.length&&!next)next=d}
+ $('pn').textContent=a+' of '+b+' checks passed';$('pb').style.width=a/b*100+'%';
+ const i=next?les.indexOf(next)+1:0;$('go').textContent=!next?'See the build order':a?'Continue lesson '+i:'Start lesson 1';$('go').href=next?'#lesson-'+i:'#order'}
+const note=t=>{$('ps').textContent=t};
+function keep(id,data){loc[id]=data;try{localStorage.setItem(KEY,JSON.stringify(loc));note('Saved in this browser.')}catch{note('This browser is blocking saving. Save a backup before you close the page.')}}
+function put(id,d){if(!d)return;const c=ck.find(x=>x.dataset.k===id);if(c)c.checked=!!d.v;const n=nt.find(x=>'n-'+x.dataset.n===id);if(n&&document.activeElement!==n)n.value=d.t||''}
+for(const k in loc)put(k,loc[k]);tally();
+document.addEventListener('change',e=>{if(e.target.dataset?.k){keep(e.target.dataset.k,{v:e.target.checked});tally()}});
+const tm={};document.addEventListener('input',e=>{const n=e.target.dataset?.n;if(!n)return;clearTimeout(tm[n]);tm[n]=setTimeout(()=>keep('n-'+n,{t:e.target.value}),700)});
+const today=()=>{const d=new Date();return d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0')};
+function flush(){for(const n of nt)if(n.value!==(loc['n-'+n.dataset.n]?.t||'')){clearTimeout(tm[n.dataset.n]);keep('n-'+n.dataset.n,{t:n.value})}}
+addEventListener('pagehide',flush);
+$('bs').onclick=()=>{flush();const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([JSON.stringify({course:KEY,saved:today(),data:loc},null,1)],{type:'application/json'}));a.download='cabinet-course-progress-'+today()+'.json';document.body.append(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(a.href),4000);note('Backup saved to your downloads. Open it with Restore on your other device.')};
+$('br').onclick=()=>$('bf').click();
+$('bf').onchange=async e=>{const f=e.target.files[0];e.target.value='';if(!f)return;try{const j=JSON.parse(await f.text());if(j.course!==KEY||typeof j.data!=='object'||!j.data)throw 0;
+ for(const c of ck){const d=j.data[c.dataset.k];if(d)keep(c.dataset.k,{v:d.v===true})}for(const n of nt){const d=j.data['n-'+n.dataset.n];if(typeof d?.t==='string')keep('n-'+n.dataset.n,{t:d.t})}
+ for(const k in loc)put(k,loc[k]);tally();note('Backup restored.')}catch{note("That file isn't a backup from this course. Nothing was changed.")}};
+
+/* ---- links open their lesson ---- */
+function open(){const d=location.hash&&$(location.hash.slice(1));if(d?.matches?.('.les')){d.open=true;d.scrollIntoView()}}
+addEventListener('hashchange',open);$('go').addEventListener('click',()=>setTimeout(open));open();
+}
+</script>
+</body>
+</html>
